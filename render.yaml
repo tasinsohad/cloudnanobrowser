@@ -1,0 +1,19 @@
+# Render deployment configuration
+databases:
+  # No database needed for this app
+
+services:
+  - type: web
+    name: cloud-nano-browser
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+      - key: PORT
+        value: "8000"
+      - key: GEMINI_API_KEY
+        fromGroup: cloud-nano-browser-secrets
+      - key: OPENROUTER_API_KEY
+        fromGroup: cloud-nano-browser-secrets

@@ -1,0 +1,29 @@
+# Cloud Nano Browser - Python Dependencies
+# Cloud-based Browser Automation System
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Async HTTP Client
+aiohttp>=3.9.0
+
+# Configuration Management
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Browser Automation
+playwright>=1.41.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Data Serialization
+orjson>=3.9.0
+
+# Development Tools (Optional)
+python-dotenv>=1.0.0
+httpx>=0.26.0
+
+# Gunicorn for production deployment
+gunicorn>=21.0.0
